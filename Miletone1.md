@@ -32,9 +32,9 @@ N | Type | Description | QA Scenario (Stimulus / Source of stiulus / Artifact / 
 
 N | Type | Description | Tactics | Design Decision | Experiments
 -- | -- | -- | -- | -- | --
-1 | Performance | System shall adjust video quality as necessary to maintain communication quality (latency) as possible | Manage work requests | Use dynamic video quality change logics by detecting realtime network conditions | Dynamic video quality changes
-2 | Performance | System shall support audio only call mode for poor network condition | Manage work requests | Use dynamic video quality change logics by detecting realtime network conditions | Dynamic video quality changes
-3 | Availability | System shall check unexpected call drop and notify user of proper information | Monitor Tactics | Use / Check Hearbeat signal to check condition of participant and determine call drop condition | Call drop experiments
+1 | Performance | System shall adjust video quality as necessary to maintain communication quality (latency) as possible | Manage work requests | Use dynamic video quality change logics by detecting realtime network conditions | #E1 Dynamic video quality changes
+2 | Performance | System shall support audio only call mode for poor network condition | Manage work requests | Use dynamic video quality change logics by detecting realtime network conditions | #E1 Dynamic video quality changes
+3 | Availability | System shall check unexpected call drop and notify user of proper information | Monitor Tactics | Use / Check Hearbeat signal to check condition of participant and determine call drop condition | #E2 Call drop experiments
 
 ## Experiment #1 : Dynamic video quality changes (QA : Performance)
 
