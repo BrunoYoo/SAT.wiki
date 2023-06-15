@@ -1,6 +1,6 @@
 ***
-1. Architectural Driver를 도출하고. 
-2. 이 안에 있는 QA중에서 High Priority 를 도출하고 (그 근거와 함께) ASR을 만들고 
+1. Requirement 를 도출하고. 
+2. Requirement 중에서 AD / ASR 를 도출하고  
 3. 그 ASR 을 달성하기 위한 Design decision 을 정하고
 4. 이 Design desicion 의 유효성을 확인하기 위한 Experiments 를 설계하고 기대결과만들기 
 5. Experiments와 role deifne을 포함한 전체적인 Project Plan 수립 
