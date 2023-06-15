@@ -36,14 +36,17 @@ N | Type | Description | Tactics | Design Decision | Experiments
 2 | Performance | System shall support audio only call mode for poor network condition | Manage work requests | Use dynamic video quality change logics by detecting realtime network conditions | Dynamic video quality changes
 3 | Availability | System shall check unexpected call drop and notify user of proper information | Monitor Tactics | Use / Check Hearbeat signal to check condition of participant and determine call drop condition | Call drop experiments
 
-## Experiment #1 : Dynamic video quality changes
+## Experiment #1 : Dynamic video quality changes (QA : Performance)
 
 ### Objective
-- To find the optimal video quality of transmission considering environmental factors that can affect network conditions using test PI router. 
+- To find the optimal video quality considering environmental factors that can affect network conditions using test PI router. 
 - Team will find best possible video quality to meet low latency
 - Team will define lowest possible video quality for audio only mode. 
 
 ### Expected outcome
+- Video quality and error esult to find optimal video quality variables in 3 users conference call condition
+- Client module for dynamic video quality changes 
+
 No. | Sender | Environment | Receiver | Result
 -- | -- | -- | -- | --
 1 | bit rate / fps (Target, query for customer) | drop, jitter, bandwidth | buffer size (latency, query for customer) | rendering jitter, drop
@@ -93,14 +96,15 @@ No. | BitRate | Bandwidth | Jitter | Buffer size | Frame drop | Rendering Jitter
 4. Describe Result in the table 
 5. Determin optimial video quality for 3 users, Audio only mode conditions
 
-## Experiment #2 : Detecting Call drop 
+## Experiment #2 : Detecting Call drop (QA : Performance)
 
 ### Objective
 - To find the system can detect various kind of call drop condition and notify user of that information
 - Team will find best possible Headbeat signal information & repeat time
 
 ### Expected outcome
-- Find best heart beat repeat time 
+- Proper heart beat repeat time (TBD)
+- Client module for call drop detection
 
 ### Resource required
 - 2 laptops 
