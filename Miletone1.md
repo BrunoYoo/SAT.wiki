@@ -7,7 +7,7 @@
 ***
 
 
-# Architectural Drivers
+# Requirements
 ## Functional Requirements
 
 ![image](https://github.com/BrunoYoo/SAT/assets/101427090/a07570d3-aeba-4be4-8e57-60ad25878f1f)
