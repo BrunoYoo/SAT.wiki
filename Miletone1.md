@@ -48,7 +48,6 @@ No. | Sender | Environment | Receiver | Result
 -- | -- | -- | -- | --
 1 | bit rate / fps (Target, query for customer) | drop, jitter, bandwidth | buffer size (latency, query for customer) | rendering jitter, drop
 
-
   | Sender | Environemnt | Environemnt | Receiver | Result | Result
 -- | -- | -- | -- | -- | -- | --
 No. | BitRate | Bandwidth | Jitter | Buffer size | Frame drop | Rendering Jitter
@@ -95,7 +94,31 @@ No. | BitRate | Bandwidth | Jitter | Buffer size | Frame drop | Rendering Jitter
 5. Determin optimial video quality for 3 users, Audio only mode conditions
 
 ## Experiment #2 : Detecting Call drop 
-TBD
+
+### Objective
+- To find the system can detect various kind of call drop condition and notify user of that information
+- Team will find best possible Headbeat signal information & repeat time
+
+### Expected outcome
+- Find best heart beat repeat time 
+
+### Resource required
+- 2 laptops 
+- Intermediate client software which support only 1:1 TCP connection
+- Rasbery PI Test router to make local network. 
+
+### Experiment description
+
+![image](https://github.com/BrunoYoo/SAT/assets/101427090/cad885ea-222b-412f-a20a-9e34f9a719db)
+
+1. Setup 2 laptops in PI network environment 
+2. Each client have below basic call session features. 
+  1. Request call 
+  2. Answer call 
+  3. End call
+  4. Disconnect TCP connection (for engineering purpose)
+3. Make active call session between two clients. 
+4. Disconnect TCP in one client and check the other clients detects call drop and notify user of that information
 
 # Project Plan (Roadmap)
 
