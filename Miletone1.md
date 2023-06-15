@@ -27,23 +27,14 @@ N | Type | Description | QA Scenario (Stimulus / Source of stiulus / Artifact / 
 3 | Availability | System shall check unexpected call drop and notify user of proper information | When active call dropped by user or unexpected network conditions, System will detect this condition within 1 seconds and notify user proper message. | 2
 4 | Security | System shall save user password in secure way not to expored by attackers who extract user data from server | When attackers extract user data from server in any cases, user password data should not be identified. | 4
 
-## ASR (Key requirements)
-- Items & Proper tactics & technical experiments. (Questions and result --> Answers)
+# ASR & Design decisions 
+- Key QA requirement, Tactics, Design decision, Experiments plan, Risk assessment
 
-N | Type | Description | Tactics
--- | -- | -- | --
-1 | Performance | System shall adjust video quality as necessary to maintain communication quality (latency) as possible | Manage work requests
-2 | Performance | System shall support audio only call mode for poor network condition | Manage work requests
-3 | Availability | System shall check unexpected call drop and notify user of proper information | Monitor Tactics
-
-# Design decisions 
-- QA requirement, Design decision, Experiments plan
-
-N | Type | Description | Design Decision | Experiments
--- | -- | -- | -- | --
-1 | Performance | System shall adjust video quality as necessary to maintain communication quality (latency) as possible | Use dynamic video quality change logics by detecting realtime network conditions | Dynamic video quality experiments
-2 | Performance | System shall support audio only call mode for poor network condition | Use dynamic video quality change logics by detecting realtime network conditions | Dynamic video quality experiments
-3 | Availability | System shall check unexpected call drop and notify user of proper information | Use / Check Hearbeat signal to check condition of participant and determine call drop condition | Call drop experiments
+N | Type | Description | Tactics | Design Decision | Experiments
+-- | -- | -- | -- | -- | --
+1 | Performance | System shall adjust video quality as necessary to maintain communication quality (latency) as possible | Manage work requests | Use dynamic video quality change logics by detecting realtime network conditions | Dynamic video quality changes
+2 | Performance | System shall support audio only call mode for poor network condition | Manage work requests | Use dynamic video quality change logics by detecting realtime network conditions | Dynamic video quality changes
+3 | Availability | System shall check unexpected call drop and notify user of proper information | Monitor Tactics | Use / Check Hearbeat signal to check condition of participant and determine call drop condition | Call drop experiments
 
 ## Experiment #1 : Dynamic video quality changes
 
@@ -51,9 +42,6 @@ N | Type | Description | Design Decision | Experiments
 - To find the optimal video quality of transmission considering environmental factors that can affect network conditions using test PI router. 
 - Team will find best possible video quality to meet low latency
 - Team will define lowest possible video quality for audio only mode. 
-
-### Status 
-Planned
 
 ### Expected outcome
 No. | Sender | Environment | Receiver | Result
@@ -106,10 +94,44 @@ No. | BitRate | Bandwidth | Jitter | Buffer size | Frame drop | Rendering Jitter
 4. Describe Result in the table 
 5. Determin optimial video quality for 3 users, Audio only mode conditions
 
-## Experiment #2 : Call drop 
+## Experiment #2 : Detecting Call drop 
 TBD
 
 # Project Plan (Roadmap)
 
-
+  - Division of roles
+    - Architecture Documentation 
+    - System development
+      - Client (Window Application)
+      - Server (Backend Application)
+    - Experiments & Evaluation Test
+  - Scheudle
+    - **W1 : Analysis & Design**
+      - Analysis requirement and define architecture drivers. 
+      - Define overall architecture and roles
+      - Understand system's technical aspect w/ Sample code
+      - Sumission Milestone #1
+    - **W2 : Design & Implementation**
+      - Design more detailed architecture
+      - Experiment #1 : Dynamic video quality changes
+      - Experiment #2 : Detecting call drop
+      - Implement basic Client application. (eg. Log console and several buttons for test)
+      - Impelment basic Server applications. (eg. Log console and several buttons for test) 
+      - Implement Client's P2P transaction module for video / audio including device driver interface
+    - **W3 : Implementation** 
+      - Refine architecture.      
+      - Implement Client's Multi-point P2P transaction module for video / audio including device driver interface
+      - Implement Client's Session manager. 
+      - Implement Server's Session manager. 
+      - Implement Server's database scheme & directory service. 
+      - Sumission Milestone #2
+    - **W4 : Implementation & Integration**
+      - Implement Client's User/Contact manager
+      - Implement Server's User/Contact manager
+      - Refine Client's UX for final evaluation
+      - Refine Server's UX for final evaluation
+    - **W5 : System / Integration test**
+      - Test & Validate overall features. 
+      - Debug & improve system quality
+      - Prepare presentation. 
 
