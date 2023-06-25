@@ -31,6 +31,8 @@ ASR / Architectural Approach / Risk assessment / Experiments
 ------------------------------------------------------------------------------------------
 I will explain in more detail about the ASRs and Risks we have derived, and our team's architecture approach.
 
+**<1>**
+
 First, in order to meet the performance requirements, the system should maintain call quality when network capacity reduced. 
 we asked the following two questions. 
 
@@ -41,12 +43,17 @@ To answer the two questions, we made a experiment to find the correlation betwee
 The purpose of this experiment is to keep  the communication quality (cut, distortion) by reducing the video resolution as the network bandwidth decreases. 
 (we think the results of this experiment are considered a Manage work requests strategy for  performance requirements.)
 
+**<2>**
 
 Second, in order to meet the availability requirements that the system should maintain call quality if the amount of network jitter increases. we asked the following question. Is it possible to detect and change the receive buffer in the UDP receiver module for network jitter?
 To answer the question, we have specified the experiment to check if the receiver can improve the network jitter problem using a jitter buffer. We expect to be able to adjust the proper jitter buffer  to reduce the network jitter. 
 
+**<3>**
+
 Third, in order to meet the availability requirements that the system should maintain call quality if the amount of packet drops.  we asked the following question. Can we  improve/recover the packet loss by detecting them and duplicating the packets that were previously received?
 So we have specified the experiment to check if the receiver can improve the packet loss problem using duplication/reordering method. 
+
+**<4>**
 
 Finally, about Risks, most of our team members are currently don't have technical background and experience in VoIP System. In order to understand the relevant technology, we are doing in-depth discussions and studies. Also we are considering to use and integrate GSTreamer library for  development conveniences and shedule. 
 
