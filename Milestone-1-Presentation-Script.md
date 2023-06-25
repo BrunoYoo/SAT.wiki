@@ -82,3 +82,15 @@ we would like to welcome any questions or feedbacks now.
 Thank you Sir!
 
 
+
+
+
+------------------------------------------------------------------------------------------
+Appendix. 
+------------------------------------------------------------------------------------------
+<STAR vs Linear>
+
+We still have significant concern of whether to use STAR Topology or Peer to Peer. 
+We decided to use STAR Topology at the moment considering the consistent client behavior and better session management, and higher video resolution for more users within a limited bandwidth. Also Dan commented system should gurantee the maximum 10 participants. 
+
+However, from an evaluation point of view, we will test with 4 people, and for the laptop's limited camera resolution, the peer-to-peer method may be a better choice. We believe this can be changed after we get the results of the experiment. 
