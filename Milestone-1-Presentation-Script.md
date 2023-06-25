@@ -3,8 +3,8 @@ Introduction / Project Plan (Overview)
 ------------------------------------------------------------------------------------------
 
 Hello, Let me start the Team1 presentation of Milestone 1. 
-At the top of the page, we have listed our understanding Milestone 1 approach
 
+At the top of the page, we have listed our understanding Milestone 1 approach
 To summarize,
 We understand that the customer wants a VoIP and video communication system that runs in a network environment utilizing user accounts, and they want stable and high-quality communication, even in limited bandwidth and unstable environments.
 
@@ -15,8 +15,7 @@ And then we made an overall / initial architecture and a plan and role for each 
 ------------------------------------------------------------------------------------------
 Architecture Drivers
 ------------------------------------------------------------------------------------------
-
-First, I will talk about the how we derived the architecture driver.
+Ok. First, I will talk about the how we derived the architecture driver.
 
 In order to derive the requirements without omission, we analyzed the use-case based on the project description, we also used the method of assuming and drawing UI Workflow for User-stories. 
 
@@ -31,7 +30,6 @@ We derived tactics and design decisions to satisfy these ASRs, and at the same t
 ASR / Architectural Approach / Risk assessment / Experiments
 ------------------------------------------------------------------------------------------
 I will explain in more detail about the ASRs and Risks we have derived, and our team's architecture approach.
-
 
 First, in order to meet the performance requirements, the system should maintain call quality when network capacity reduced. 
 we asked the following two questions. 
