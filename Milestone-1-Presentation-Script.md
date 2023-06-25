@@ -1,5 +1,5 @@
 ------------------------------------------------------------------------------------------
-Introduction / Project Plan #1
+Introduction / Project Plan (Overview)
 ------------------------------------------------------------------------------------------
 
 Hello, Let me start the Team1 presentation of Milestone 1. 
@@ -28,7 +28,7 @@ We prioritized the items based on our understanding of the customer values and t
 We derived tactics and design decisions to satisfy these ASRs, and at the same time, we reviewed the risks, and we made some solutions and experiments to verify these decisions and risks.
 
 ------------------------------------------------------------------------------------------
-Architecturual approaches / Risk assessments and planned experiments
+ASR / Architectural Approach / Risk assessment / Experiments
 ------------------------------------------------------------------------------------------
 I will explain in more detail about the ASRs and Risks we have derived, and our team's architecture approach.
 
@@ -56,7 +56,7 @@ As we explained we planned four different experiments to verify each of our desi
 Under the assumption that we can prove these decisions risks through these experiments, we have established the project overall plan at this point.
 
 ------------------------------------------------------------------------------------------
-Project Plan #2
+Project Plan (Detail)
 ------------------------------------------------------------------------------------------
 
 I will summarize our project plan.
