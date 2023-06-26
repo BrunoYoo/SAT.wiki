@@ -5,6 +5,7 @@ Introduction / Project Plan (Overview)
 Hello, Let me start the Team1 presentation of Milestone 1. 
 
 At the top of the page, we have listed our understanding Milestone 1 approach
+
 To summarize,
 We understand that the customer wants a VoIP and video communication system that runs in a network environment utilizing user accounts, and they want stable and high-quality communication, even in limited bandwidth and unstable environments.
 
